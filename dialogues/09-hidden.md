@@ -38,6 +38,12 @@ outsmall 把麻雀和植物放在了一起，让费曼所说的“默认前提�
 - [植物感知能力的证据该如何判断？](https://doi.org/10.1007/s10539-024-09953-1)　Mads Jørgensen Hansen 对植物主观体验研究方法的评述。
 - [《斯坦福哲学百科》中的泛心论](https://plato.stanford.edu/entries/panpsychism/)　讨论基本体验怎样与整体主体相关的不同观点。
 
+## 论文附件
+
+[《意识连续演化与意识密度进化理论》中英文全文](../papers/consciousness.md)　·　[PDF 阅读版（18 页）](../papers/consciousness.pdf)
+
+这是作者自行公开的预印本，依据投稿母版的中英文文本重排。第 2 节列出两项假设，第 3 节提出意识密度的表达式，第 8 节讨论意识体平权。
+
 ---
 
-上一篇 · [如果麻雀永远不会回报你](08-sparrows.md)　｜　[返回目录](../README.md)
+上一篇 · [如果麻雀永远不会回报你](08-sparrows.md)　｜　[返回目录](../README.md)　｜　下一篇 · [谁规定慢的那一方就该让路？](10-speed.md)
